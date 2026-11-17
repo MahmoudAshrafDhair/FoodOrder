@@ -1,5 +1,5 @@
 <resources>
     <string name="app_name">First Project</string>
     <string name="cart_title">Your Cart</string>
-    <string name="about">hungry ? Order Now</string>
+    <string name="about"> Order Now</string>
 </resources>
