@@ -3,4 +3,5 @@
     <string name="cart_title">Your Cart</string>
     <string name="about"> Order Now</string>
     <string name="cart_empty">Your Cart Is Empty</string>
+    <string name="cart_item">Item</string>
 </resources>
