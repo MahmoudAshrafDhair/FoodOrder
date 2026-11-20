@@ -5,4 +5,5 @@
     <string name="cart_empty">Your Cart Is Empty</string>
     <string name="cart_item">Item</string>
     <string name="cart_total">Total</string>
+    <string name="cart_clear">Clear Cart</string>
 </resources>
