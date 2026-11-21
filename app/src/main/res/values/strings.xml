@@ -6,4 +6,6 @@
     <string name="cart_item">Item</string>
     <string name="cart_total">Total</string>
     <string name="cart_clear">Clear Cart</string>
+    <string name="menu_title">Menu</string>
+    <string name="menu_empty">No dishes yet</string>
 </resources>
