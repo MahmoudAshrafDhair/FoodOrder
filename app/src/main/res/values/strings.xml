@@ -9,4 +9,6 @@
     <string name="menu_title">Menu</string>
     <string name="menu_empty">No dishes yet</string>
     <string name="tatel">Cart Totel</string>
+    <string name="clear">Not Date</string>
 </resources>
+
