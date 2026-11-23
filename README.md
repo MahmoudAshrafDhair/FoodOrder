@@ -1,4 +1,4 @@
 Hello android Studio
 A Simple Food Ordering App
-Test Test Test
+Test test test
 Features mune,cart , chechout

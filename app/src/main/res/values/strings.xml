@@ -8,4 +8,5 @@
     <string name="cart_clear">Clear Cart</string>
     <string name="menu_title">Menu</string>
     <string name="menu_empty">No dishes yet</string>
+    <string name="tatel">Cart Totel</string>
 </resources>
