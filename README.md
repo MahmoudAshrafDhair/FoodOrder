@@ -1,4 +1,3 @@
-Hello android Studio
-A Simple Food Ordering App
-Test test test
-Features mune,cart , chechout
+# FoodOrder
+
+A food ordering app for Android, written in Java.
